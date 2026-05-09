@@ -1,0 +1,44 @@
+name: quiz_app
+description: "ذكاء Lite - تطبيق الاختبارات الذكية"
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  google_fonts: ^6.2.1
+  flutter_localizations:
+    sdk: flutter
+  animate_do: ^5.1.0
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  web:
+    generate: true
+    image_path: "assets/logo.png"
+    background_color: "#0D1B2A"
+    theme_color: "#00897B"
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
